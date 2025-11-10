@@ -1,0 +1,15 @@
+/* :root guarda variables globales de CSS, -- son las variables
+   Las uso para cambiar el tema sin tener que modificar todo el estilo. */
+/* Condición 2: Variables globales para los temas */
+:root {
+  --fondo: #fff4fc;
+  --texto: #110038;
+  --boton: #f7c9f3;
+  --texto-boton: #110038;
+  --borde-boton: #110038;
+}
+
+body {
+  background-color: var(--fondo);
+  color: var(--texto);
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link
+      id="favicon"
+      rel="icon"
+      type="image/png"
+      href="assets/images/gifOF_logo.png">
+    <title>GifOS - Crear GIF</title>
+
+    <!-- Estilos globales -->
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/components.css">
+
+    <!-- Fuente principal -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet">
+
+    <!-- Tema -->
+    <link id="hoja-estilos" rel="stylesheet" href="styles/themes/day.css">
+    <link
+      rel="shortcut icon"
+      href="assets/images/gifOF_logo.png"
+      type="image/png">
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="barra-superior">
+        ¡Bienvenidos/as a GifOS.com! --------- Donde los gifs están //////
+        Número de visitas: 12.765.803
+      </div>
+
+      <div class="contenedor-header">
+        <a href="index.html">
+          <img
+            id="logo"
+            src="assets/images/gifOF_logo.png"
+            alt="GifOS logo"
+            class="logo">
+        </a>
+
+        <nav class="menu-header">
+          <a href="crear-gif.html" class="boton-header">Crear Guifos</a>
+
+          <div class="dropdown">
+            <button id="boton-tema" class="boton-header">Elegir tema ▼</button>
+            <ul id="menu-tema" class="dropdown-menu oculto">
+              <li data-tema="day">Sailor Day</li>
+              <li data-tema="night">Sailor Night</li>
+            </ul>
+          </div>
+
+          <a href="mis-gifs.html" class="link-header">Mis Guifos</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+      <section class="ventana">
+        <div class="contenedor-titulo">
+          <h2 class="titulo">Crear GIFO</h2>
+        </div>
+
+        <div class="crear-content">
+          <div class="contenedor-interno">
+            <p>
+              Aquí podrás crear tus propios GIFOS. ¡Haz clic en "Comenzar" para
+              grabar tu video y convertirlo en un GIF!
+            </p>
+            <p>
+              Una vez que termines, podrás subirlo a GifOS y compartirlo con
+              todos.
+            </p>
+          </div>
+
+          <div class="contenedor-botones">
+            <button id="btnComenzar" class="boton-header">Comenzar</button>
+            <button id="btnGrabar" class="boton-header oculto">Grabar</button>
+            <button id="btnDetener" class="boton-header oculto">Detener</button>
+            <button id="btnSubir" class="boton-header oculto">Subir GIF</button>
+          </div>
+        </div>
+
+        <div class="preview">
+          <video id="vista-previa-camara" autoplay muted playsinline></video>
+          <div id="vista-previa-gif" class="oculto"></div>
+          <div id="estado-subida" class="oculto">Subiendo GIF...</div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Scripts -->
+    <script src="js/theme.js"></script>
+    <script src="js/record.js"></script>
+    <script src="js/upload.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
